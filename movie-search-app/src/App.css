@@ -1,0 +1,93 @@
+.container{
+  display: flex;
+  flex-direction: column;  
+  align-items: center;
+  min-height: 100vh;
+  gap: 20px;
+  padding: 20px;
+}
+.movieCard{
+  max-width: 800px;
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  background: rgb(234, 183, 183);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  color: #111827;
+}
+.posterSection img{
+  width: 250px;
+  height: 375px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.infoSection{
+  flex: 1;
+}
+.infoSection h2{
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+.infoSection p{
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.movieCard:hover{
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.header{
+  padding: 30px;
+  width: 95%;
+  border-radius: 20px;
+  border: none;
+  background-color: rgb(234, 183, 183);
+  color: #111827;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 8px 10px rgba(0,0,0,0.15);
+  margin: 0 0 20px 0;
+}
+.searchSpace{
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  align-items: center;
+}
+
+input{
+   width: 350px;
+   padding: 10px 15px;
+   border-radius: 10px;
+   border: 1px solid grey;
+   box-shadow: 0 8px 10px rgba(0,0,0,0.15);
+}
+
+button{
+  padding: 10px 20px 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(234, 183, 183);
+  box-shadow: 0 8px 10px rgba(0,0,0,0.15);
+  color: #111827;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+button:hover{
+  transform: scale(1.05);
+}
+button:active{
+  transform: scale(0.95);
+}
+.movieCard:hover{
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+input:focus{
+  outline: none;
+  border: 2px solid rgb(234, 183, 183);
+}
