@@ -1,0 +1,68 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.header{
+    background-color: rgb(148, 231, 141);
+    width: 95%;
+    text-align: center;
+    padding: 30px 30px 30px 30px;
+    margin: 20px 20px 20px 20px;
+    border-radius: 20px;
+    color: rgb(54, 49, 49);
+    box-shadow: 0 10px 12px rgba(26, 15, 15, 0.1);
+}
+.searchArea{
+    margin: 10px;
+}
+input{
+    width: 300px;
+    height: 40px;
+    border-radius: 10px;
+    margin: 10px;
+    border: 2px solid rgb(148, 231, 141);
+    color: rgb(54, 49, 49);
+    box-shadow: 0 10px 12px rgba(26, 15, 15, 0.1);
+}
+button{
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(148, 231, 141);
+    color: rgb(54, 49, 49);
+    cursor: pointer;
+    box-shadow: 0 10px 12px rgba(26, 15, 15, 0.1);
+    transition: transform 0.3s;
+}
+.card{
+    background-color: rgb(148, 231, 141);
+    max-width: 800px;
+    width: 100%;
+    padding: 30px;
+    box-shadow: 0 10px 12px rgba(26, 15, 15, 0.1);
+    border-radius: 10px;
+    margin: 10px;
+    transition: transform 0.3s;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+button:hover{
+    transform: scale(1.05);
+}
+button:active{
+  transform: scale(0.95);
+}
+.icon{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+.icon img{
+    width: 80px;
+    height: 80px;
+}
+
